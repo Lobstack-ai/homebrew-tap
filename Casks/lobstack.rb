@@ -1,15 +1,15 @@
 cask "lobstack" do
-  version "0.11.11"
-  sha256 "57bd41b94a452a99fc15ebb41465878eeeeb976300c3dd88c5a0744c6c8133b1"
+  version "0.11.20"
+  sha256 "460b7104186b420f2fc6c08494c44e2a4c68595ac5ee24b1c82e925ecf355043"
 
-  # lob-bot is private, so the GitHub asset URL is a 404 for Homebrew.
+  # Lobstack-ai/app is private, so the GitHub asset URL is a 404 for Homebrew.
   # `version=` pins lobstack.ai's download route to this one release.
-  url "https://www.lobstack.ai/api/download/lob-bot?platform=macos&version=#{version}&asset=Lobstack_#{version}_aarch64.dmg&utm_source=homebrew"
+  url "https://www.lobstack.ai/api/download/app?platform=macos&version=#{version}&asset=Lobstack_#{version}_aarch64.dmg&utm_source=homebrew"
   name "Lobstack"
-  desc "Desktop home for your AI agents"
+  desc "AI agents on your computer that ask before they act"
   homepage "https://www.lobstack.ai/"
 
-  # The app updates itself (Settings › Updates).
+  # The app updates itself (Settings › About & Updates).
   auto_updates true
   depends_on arch: :arm64
   depends_on macos: ">= :catalina"
