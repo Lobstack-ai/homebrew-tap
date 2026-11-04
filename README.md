@@ -1,11 +1,48 @@
-# Lobstack Homebrew tap
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.lobstack.ai/brand/lobstack-mark-light-128.png">
+    <img src="https://www.lobstack.ai/brand/lobstack-mark-128.png" alt="Lobstack" width="44">
+  </picture>
+</p>
+
+# homebrew-tap
+
+The Homebrew tap that installs the Lobstack app on a Mac.
 
 ```sh
 brew install --cask lobstack-ai/tap/lobstack
 ```
 
-Installs [Lobstack](https://www.lobstack.ai), the desktop app where AI agents ask before they act. Apple Silicon Macs. The app updates itself afterwards.
+The Lobstack app is a desktop app where AI agents do real work and ask before
+they change anything. This cask is for Apple Silicon Macs on macOS Catalina or
+later. There is no Intel build. After the install, the app updates itself.
 
-- Cask: [`Casks/lobstack.rb`](Casks/lobstack.rb). Its source of truth is `packaging/homebrew` in the app repository.
-- New version: `brew bump-cask-pr --version X.Y.Z lobstack-ai/tap/lobstack`, or edit `version` and `sha256` (`shasum -a 256` of the new `.dmg`).
-- Problems: [lobstack.ai/docs/support](https://www.lobstack.ai/docs/support).
+> This repository is private, so the command above works only for someone
+> with access to it until the tap is made public. Everyone else downloads the
+> app from [lobstack.ai/download](https://www.lobstack.ai/download).
+
+## What is in it
+
+- [`Casks/lobstack.rb`](Casks/lobstack.rb), the cask. It downloads the signed
+  `.dmg` for one pinned version from lobstack.ai's download route, because the
+  app's GitHub releases are private.
+- `brew uninstall --zap --cask lobstack` also removes the support, cache and
+  preference folders the cask lists.
+
+## Updating the cask
+
+The source of truth is `packaging/homebrew` in the app repository. Copy it
+here after each app release, or bump the version in place:
+
+```sh
+brew bump-cask-pr --version X.Y.Z lobstack-ai/tap/lobstack
+```
+
+Or edit `version` and `sha256` by hand. The hash is `shasum -a 256` of the new
+`.dmg`.
+
+## Links
+
+- [lobstack.ai](https://www.lobstack.ai)
+- [Download the app](https://www.lobstack.ai/download) for Windows, macOS and Linux
+- [Docs](https://www.lobstack.ai/docs) · [Support](https://www.lobstack.ai/docs/support)
