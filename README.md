@@ -1,8 +1,10 @@
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://www.lobstack.ai/brand/lobstack-mark-light-128.png">
-    <img src="https://www.lobstack.ai/brand/lobstack-mark-128.png" alt="Lobstack" width="44">
-  </picture>
+<p align="center">
+  <a href="https://www.lobstack.ai/download">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lobstack-ai/.github/main/profile/assets/banner-light.png">
+      <img src="https://raw.githubusercontent.com/Lobstack-ai/.github/main/profile/assets/banner-dark.png" alt="Lobstack. The computer where AI does the work and asks first." width="900">
+    </picture>
+  </a>
 </p>
 
 # homebrew-tap
@@ -17,15 +19,13 @@ The Lobstack app is a desktop app where AI agents do real work and ask before
 they change anything. This cask is for Apple Silicon Macs on macOS Catalina or
 later. There is no Intel build. After the install, the app updates itself.
 
-> This repository is private, so the command above works only for someone
-> with access to it until the tap is made public. Everyone else downloads the
-> app from [lobstack.ai/download](https://www.lobstack.ai/download).
+On Windows or Linux, get the app from
+[lobstack.ai/download](https://www.lobstack.ai/download).
 
 ## What is in it
 
 - [`Casks/lobstack.rb`](Casks/lobstack.rb), the cask. It downloads the signed
-  `.dmg` for one pinned version from lobstack.ai's download route, because the
-  app's GitHub releases are private.
+  `.dmg` for one pinned version from lobstack.ai's download route.
 - `brew uninstall --zap --cask lobstack` also removes the support, cache and
   preference folders the cask lists.
 
@@ -44,5 +44,5 @@ Or edit `version` and `sha256` by hand. The hash is `shasum -a 256` of the new
 ## Links
 
 - [lobstack.ai](https://www.lobstack.ai)
-- [Download the app](https://www.lobstack.ai/download) for Windows, macOS and Linux
+- [App source](https://github.com/Lobstack-ai/app), Apache-2.0
 - [Docs](https://www.lobstack.ai/docs) · [Support](https://www.lobstack.ai/docs/support)
