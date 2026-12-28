@@ -2,20 +2,20 @@
   <a href="https://www.lobstack.ai/download">
     <picture>
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lobstack-ai/.github/main/profile/assets/banner-light.png">
-      <img src="https://raw.githubusercontent.com/Lobstack-ai/.github/main/profile/assets/banner-dark.png" alt="Lobstack. The computer where AI does the work and asks first." width="900">
+      <img src="https://raw.githubusercontent.com/Lobstack-ai/.github/main/profile/assets/banner-dark.png" alt="Lobstack. The computer where AI does the work and asks first, beside the LobstackOS desktop." width="900">
     </picture>
   </a>
 </p>
 
 # homebrew-tap
 
-The Homebrew tap that installs the Lobstack app on a Mac.
+The Homebrew tap that installs LobstackOS on a Mac.
 
 ```sh
 brew install --cask lobstack-ai/tap/lobstack
 ```
 
-The Lobstack app is a desktop app where AI agents do real work and ask before
+LobstackOS is a desktop where AI agents do real work and ask before
 they change anything. This cask is for Apple Silicon Macs on macOS Catalina or
 later. There is no Intel build. After the install, the app updates itself.
 
