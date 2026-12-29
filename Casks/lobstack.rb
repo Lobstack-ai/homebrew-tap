@@ -1,6 +1,6 @@
 cask "lobstack" do
-  version "0.12.2"
-  sha256 "46cc9a7746501194fdc2cf9874eabe0722d7cc3fc98b2034ac8b23b7d08186bd"
+  version "0.13.0"
+  sha256 "1c0646df8d39bf5ba67aaff1a8b2b7edff490f1c8eacc412b7d7ed0a44549db3"
 
   # lobstack.ai's own download address. `version=` pins it to this one release,
   # so the file and its checksum stay the same after a newer one comes out.
