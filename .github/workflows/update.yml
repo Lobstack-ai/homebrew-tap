@@ -1,0 +1,34 @@
+# Keeps the cask at the newest LobstackOS release.
+#
+# It looks for itself, a few times a day, instead of waiting to be told by the
+# app's release: that needed a token with write access to this repository, which
+# nobody had set, so the cask stood still.
+name: Update the cask
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: update-cask
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Look for a newer release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/update-cask.py
+      - name: Save it
+        run: |
+          if git diff --quiet -- Casks; then exit 0; fi
+          version="$(sed -n 's/.*version "\(.*\)"/\1/p' Casks/lobstack.rb | head -1)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --all --message "lobstack ${version}"
+          git push
