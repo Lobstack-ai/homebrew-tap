@@ -31,15 +31,10 @@ On Windows or Linux, get the app from
 
 ## Updating the cask
 
-The source of truth is `packaging/homebrew` in the app repository. Copy it
-here after each app release, or bump the version in place:
-
-```sh
-brew bump-cask-pr --version X.Y.Z lobstack-ai/tap/lobstack
-```
-
-Or edit `version` and `sha256` by hand. The hash is `shasum -a 256` of the new
-`.dmg`.
+It updates itself. A few times a day, [`update.yml`](.github/workflows/update.yml)
+looks at the app's newest release, checks that the file at the cask's address is
+the one in that release, and saves the new version here. To have it look now, run
+**Update the cask** from the Actions tab.
 
 ## Links
 

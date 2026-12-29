@@ -1,13 +1,18 @@
 cask "lobstack" do
-  version "0.11.32"
-  sha256 "a8dda1dabf6063fa55083786d1e3ac6fe10adb069cd20f959e6f5d127c41ab7f"
+  version "0.12.2"
+  sha256 "46cc9a7746501194fdc2cf9874eabe0722d7cc3fc98b2034ac8b23b7d08186bd"
 
-  # Lobstack-ai/app is private, so the GitHub asset URL is a 404 for Homebrew.
-  # `version=` pins lobstack.ai's download route to this one release.
+  # lobstack.ai's own download address. `version=` pins it to this one release,
+  # so the file and its checksum stay the same after a newer one comes out.
   url "https://www.lobstack.ai/api/download/app?platform=macos&version=#{version}&asset=Lobstack_#{version}_aarch64.dmg&utm_source=homebrew"
   name "Lobstack"
-  desc "AI agents on your computer that ask before they act"
+  desc "Desktop where AI agents do real work and ask first"
   homepage "https://www.lobstack.ai/"
+
+  livecheck do
+    url "https://github.com/Lobstack-ai/app"
+    strategy :github_latest
+  end
 
   # The app updates itself (Settings › About & Updates).
   auto_updates true
