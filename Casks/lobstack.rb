@@ -6,7 +6,7 @@ cask "lobstack" do
   # so the file and its checksum stay the same after a newer one comes out.
   url "https://www.lobstack.ai/api/download/app?platform=macos&version=#{version}&asset=Lobstack_#{version}_aarch64.dmg&utm_source=homebrew"
   name "Lobstack"
-  desc "Desktop where AI agents do real work and ask first"
+  desc "Desktop where AI agents do the work"
   homepage "https://www.lobstack.ai/"
 
   livecheck do
