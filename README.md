@@ -2,7 +2,7 @@
   <a href="https://www.lobstack.ai/download">
     <picture>
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lobstack-ai/.github/main/profile/assets/banner-light.png">
-      <img src="https://raw.githubusercontent.com/Lobstack-ai/.github/main/profile/assets/banner-dark.png" alt="Lobstack. The computer where AI does the work and asks first, beside the LobstackOS desktop." width="900">
+      <img src="https://raw.githubusercontent.com/Lobstack-ai/.github/main/profile/assets/banner-dark.png" alt="Lobstack. The computer where AI does the work, beside the LobstackOS desktop." width="900">
     </picture>
   </a>
 </p>
